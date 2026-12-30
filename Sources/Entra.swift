@@ -25,7 +25,7 @@ final class Entra: NSObject {
         static let `default` = Config(
             clientID: "d3590ed6-52b3-4102-aeff-aad2292ab01c",   // Microsoft Account Service (MAS)
             tenantID: "f6b3cec6-a862-4a40-9ab4-00d6e11e6f0f",   // Spark
-            redirectURI: "https://login.microsoftonline.com/f6b3cec6-a862-4a40-9ab4-00d6e11e6f0f/oauth2/nativeclient",
+            redirectURI: "msauth.com.microsoft.Outlook://auth",
             scopes: ["openid", "profile", "offline_access", "Calendars.ReadWrite"])
 
         var authorizeURL: URL { URL(string: "https://login.microsoftonline.com/\(tenantID)/oauth2/v2.0/authorize")! }
